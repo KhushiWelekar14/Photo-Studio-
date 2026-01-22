@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PhotoStudio | Online Booking</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f8f9fa;
+        }
+
+        /* Navbar */
+        header {
+            background: #111;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        header h2 {
+            color: #ff9800;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url("https://images.unsplash.com/photo-1520857014576-2c4f4c972b57") center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+        }
+
+        .hero p {
+            margin: 15px 0;
+            font-size: 18px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: #ff9800;
+            color: black;
+            border: none;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #ffa726;
+        }
+
+        /* Section */
+        section {
+            padding: 60px 80px;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .title h2 {
+            font-size: 36px;
+            color: #333;
+        }
+
+        /* Services */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #ff9800;
+        }
+
+        /* Packages */
+        .packages {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .price {
+            font-size: 28px;
+            color: #ff9800;
+            margin: 10px 0;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        /* CTA */
+        .cta {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .cta h2 {
+            margin-bottom: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 900px) {
+
+            .services,
+            .packages,
+            .gallery {
+                grid-template-columns: repeat(1, 1fr);
+            }
+
+            section {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>📸 PhotoStudio</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Services</a>
+            <a href="#">Packages</a>
+            <a href="#">Book Now</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <div class="hero">
+        <div>
+            <h1>Capture Your Beautiful Moments</h1>
+            <p>Professional Wedding, Pre-Wedding, Birthday & Event Photography</p>
+            <a href="#" class="btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- About -->
+    <section>
+        <div class="title">
+            <h2>About Us</h2>
+        </div>
+        <p style="text-align:center; max-width:800px; margin:auto;">
+            We are a professional photography studio providing high-quality wedding, event, and commercial photography
+            services.
+            Our goal is to capture your special moments and make them memorable forever.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section>
+        <div class="title">
+            <h2>Our Services</h2>
+        </div>
+        <div class="services">
+            <div class="card">
+                <h3>Wedding Shoot</h3>
+                <p>Full wedding photography & video coverage.</p>
+            </div>
+            <div class="card">
+                <h3>Pre-Wedding</h3>
+                <p>Cinematic pre-wedding photo & video shoot.</p>
+            </div>
+            <div class="card">
+                <h3>Birthday Shoot</h3>
+                <p>Birthday and party event coverage.</p>
+            </div>
+            <div class="card">
+                <h3>Corporate Shoot</h3>
+                <p>Professional business & product shoots.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section>
+        <div class="title">
+            <h2>Packages</h2>
+        </div>
+        <div class="packages">
+            <div class="card">
+                <h3>Basic</h3>
+                <p class="price">₹10,000</p>
+                <p>1 Day Shoot<br>100 Edited Photos</p>
+            </div>
+            <div class="card">
+                <h3>Standard</h3>
+                <p class="price">₹25,000</p>
+                <p>2 Day Shoot<br>300 Edited Photos<br>Video Included</p>
+            </div>
+            <div class="card">
+                <h3>Premium</h3>
+                <p class="price">₹50,000</p>
+                <p>Full Event Coverage<br>Album + Drone + Video</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section>
+        <div class="title">
+            <h2>Our Portfolio</h2>
+        </div>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+            <img src="https://images.unsplash.com/photo-1520857014576-2c4f4c972b57">
+            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta">
+        <h2>Ready to Book Your Shoot?</h2>
+        <p>Book your photography session today and capture beautiful memories.</p>
+        <br>
+        <a href="#" class="btn">Book Appointment</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 PhotoStudio | Online Portfolio & Booking System</p>
+    </footer>
+
+</body>
+
+</html>
